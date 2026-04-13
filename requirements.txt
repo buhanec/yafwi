@@ -4,21 +4,33 @@
 #
 #    pip-compile requirements.in
 #
-astroid==2.5.1            # via pylint
-atomicwrites==1.4.0       # via pytest
-attrs==20.3.0             # via hypothesis, pytest
-colorama==0.4.4           # via pylint, pytest
-hypothesis==6.7.0         # via -r requirements.in
-iniconfig==1.1.1          # via pytest
-isort==5.7.0              # via pylint
-lazy-object-proxy==1.5.2  # via astroid
-mccabe==0.6.1             # via pylint
-packaging==20.9           # via pytest
-pluggy==0.13.1            # via pytest
-py==1.10.0                # via pytest
-pylint==2.7.2             # via -r requirements.in
-pyparsing==2.4.7          # via packaging
-pytest==6.2.2             # via -r requirements.in
-sortedcontainers==2.3.0   # via hypothesis
-toml==0.10.2              # via pylint, pytest
-wrapt==1.12.1             # via astroid
+astroid==2.5.1
+    # via pylint
+attrs==20.3.0
+    # via hypothesis
+hypothesis==6.7.0
+    # via -r requirements.in
+iniconfig==1.1.1
+    # via pytest
+isort==5.7.0
+    # via pylint
+lazy-object-proxy==1.5.2
+    # via astroid
+mccabe==0.6.1
+    # via pylint
+packaging==26.0
+    # via pytest
+pluggy==1.6.0
+    # via pytest
+pygments==2.20.0
+    # via pytest
+pylint==2.7.2
+    # via -r requirements.in
+pytest==9.0.3
+    # via -r requirements.in
+sortedcontainers==2.3.0
+    # via hypothesis
+toml==0.10.2
+    # via pylint
+wrapt==1.12.1
+    # via astroid
